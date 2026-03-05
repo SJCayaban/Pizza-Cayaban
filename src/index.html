@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Pizza - Cayaban</title>
-    <link rel="stylesheet" href="../dist/output.css" />
+    <link rel="stylesheet" href="./output.css" />
     <link rel="icon" href="../img/logoo.png" />
     <script src="../js/theme-init.js"></script>
     <link
@@ -24,9 +24,9 @@
           <!-- nav -->
           <nav class="headerNav">
             <ul>
-              <li><a href="#home">Home</a></li>
-              <li><a href="#about">About</a></li>
-              <li><a href="#">Menu</a></li>
+              <li><a href="../src/index.html">Home</a></li>
+              <li><a href="../src/about.html">About</a></li>
+              <li><a href="../src/menu.html">Menu</a></li>
               <li><a href="#">Contact</a></li>
             </ul>
           </nav>
@@ -55,7 +55,7 @@
 
     <!-- body -->
     <section class="pt- pb-12 md:pt-12 md:pb-0 bg-secondary/50">
-      <div class="container pt-5 pb-5 md:pb-0">
+      <div class="container pt-5 pb-5 md:pb-0 md:w-280">
         <!-- wrapper -->
         <div class="grid grid-cols-1 gap-5 items-center lg:grid-cols-2">
           <!-- img -->
@@ -79,10 +79,10 @@
     </section>
 
     <section id="about" class="py-12 md:py-20">
-      <div class="container">
+      <div class="container md:w-280">
         <!-- wrapper -->
         <div class="grid grid-cols-1 gap-12 lg:grid-cols-2 md:gap-2">
-          <div class="relative lg:pl-15">
+          <div class="relative">
             <img
               class="rounded-4xl shadow-md object-cover border border-12 w-80 ml-15"
               src="../img/3chefs.png"
@@ -111,8 +111,9 @@
       </div>
     </section>
 
+    <!-- best food -->
     <section class="py-12 md:py-20 bg-tertiary text-white">
-      <div class="container">
+      <div class="container md:w-220">
         <!-- Title -->
         <div class="text-center max-w-3xl mx-auto mb-12">
           <h2 class="uppercase font-bold">
@@ -479,7 +480,7 @@
 
     <!-- footer -->
     <footer id="footer" class="bg-white pt-14 pb-14 text-center">
-      <div class="container">
+      <div class="container md:w-220">
         <!-- Logo -->
         <div class="flex justify-center mb-10">
           <img

@@ -135,13 +135,13 @@
     @apply flex gap-2 mb-4;
   }
   .testimonialItem {
-    @apply bg-white dark:bg-gray-800 py-10 px-12 rounded-xl shadow-md text-center mb-4;
+    @apply py-10 px-12 text-center mb-4;
   }
   .testimonialItem img {
     @apply size-20 object-cover rounded-full mx-auto mb-4;
   }
   .testimonialItem p {
-    @apply italic mb-4;
+    @apply mb-4;
   }
   .tns-outer {
     @apply overflow-hidden max-w-6xl;
@@ -165,7 +165,7 @@
     @apply border-none;
   }
   .eventTab.active {
-    @apply text-black outline outline-secondary outline-2;
+    @apply text-primary outline outline-secondary outline-2;
   }
   .eventItemWrap {
     @apply flex flex-col flex-wrap gap-5;
@@ -191,5 +191,8 @@
   }
   .footerLink {
     @apply space-y-2;
+  }
+  .storyItem p {
+    @apply py-5;
   }
 }

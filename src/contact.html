@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Menu - Get Pizza</title>
+
+    <link rel="stylesheet" href="./output.css" />
+    <link rel="icon" href="../img/logoo.png" />
+    <script src="../js/theme-init.js"></script>
+  </head>
+
+  <body>
+    <!-- header -->
+    <header class="py-7 fixed shadow-md w-full z-50">
+      <div class="container">
+        <div class="flex justify-between items-center">
+          <!-- logo -->
+          <div class="flex items-center gap-2">
+            <img class="h-12 object-cover" src="../img/LOGO.png" alt="logo" />
+          </div>
+
+          <!-- nav -->
+          <nav class="headerNav">
+            <ul>
+              <li><a href="../src/index.html">Home</a></li>
+              <li><a href="../src/about.html">About</a></li>
+              <li><a href="../src/menu.html">Menu</a></li>
+              <li><a href="../src/contact.html">Contact</a></li>
+            </ul>
+          </nav>
+
+          <div class="toggleMenu">
+            <span></span>
+            <span></span>
+          </div>
+
+          <div class="transparent"></div>
+        </div>
+      </div>
+    </header>
+
+    <!-- announcement -->
+    <section class="pt-25">
+      <div class="items-center grid grid-cols-1 text-red-800">
+        <p class="p-5 text-center">
+          This website provides information about our store. Online transactions
+          are coming soon.
+        </p>
+      </div>
+    </section>
+
+    <!-- map -->
+    <section class="pb-0">
+      <div class="container">
+        <div class="w-full h-[350px] pb-5 md:h-[450px] md:px-40">
+          <iframe
+            class="w-full h-full"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3870.372058564885!2d121.34546637586834!3d14.055193590195447!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x33bd5cd2d6006569%3A0x9075b8a72b9d5fb0!2sFrontline%20Business%20Solutions%2C%20Inc.!5e0!3m2!1sen!2sph!4v1772754909095!5m2!1sen!2sph"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- form -->
+    <section class="bg-secondary py-16">
+      <div class="container max-w-3xl">
+        <h2 class="text-center mb-10 text-5xl text-black">GET IN TOUCH</h2>
+
+        <form class="space-y-4">
+          <div class="grid grid-cols-2 md:grid-cols-2 gap-4">
+            <input class="px-6 py-3" type="text" placeholder="First Name" />
+            <input class="px-6 py-3" type="text" placeholder="Last Name" />
+          </div>
+
+          <input class="px-6 py-3" type="email" placeholder="Email Address" />
+
+          <input class="px-6 py-3" type="text" placeholder="Subject" />
+
+          <textarea
+            class="px-6 py-3"
+            rows="4"
+            placeholder="Your Message"
+          ></textarea>
+
+          <div class="text-center pt-4">
+            <button type="submit" class="btn btn--red">SUBMIT FORM</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- footer -->
+    <footer class="bg-white pt-14 pb-14 text-center">
+      <div class="container md:w-220">
+        <div class="flex justify-center mb-10">
+          <img src="../img/LOGO.png" class="h-14" />
+        </div>
+
+        <div class="grid gap-10 md:grid-cols-3 mb-10">
+          <div>
+            <h5 class="font-bold mb-3">ADDRESS</h5>
+            <p>570 8th Ave, New York, NY</p>
+            <p>10018 United States</p>
+          </div>
+
+          <div>
+            <h5 class="font-bold mb-3">BOOK A TABLE</h5>
+            <p>Dogfood Och Sliders Foodtruck.</p>
+            <p>Under Om Oss Kan Ni Låsa</p>
+          </div>
+
+          <div>
+            <h5 class="font-bold mb-3">OPENING HOURS</h5>
+            <p>Monday – Friday</p>
+            <p>10.00 AM – 11.00 PM</p>
+          </div>
+        </div>
+
+        <small class="text-primary font-medium">0123456987</small>
+      </div>
+    </footer>
+
+    <script src="../js/toggle-menu.js"></script>
+    <script src="../js/mode.js"></script>
+    <script src="../js/tab.js"></script>
+  </body>
+</html>
